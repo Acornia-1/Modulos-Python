@@ -3,4 +3,4 @@ def create_earth() -> str:
 
 
 def create_air() -> str:
-    return "Ait element created"
+    return "Air element created"
