@@ -2,6 +2,7 @@
 
 import alchemy.transmutation.recipes
 
+
 def main() -> None:
     print("=== Transmutation 0 ===")
     print(

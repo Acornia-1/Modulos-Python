@@ -10,4 +10,4 @@ def lead_to_gold() -> str:
     return (
         f"Recipe transmuting Lead to Gold: brew '{air}' "
         f"and '{potion}' mixed with '{fire}'"
-        )
+    )
